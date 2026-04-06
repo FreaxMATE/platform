@@ -1,0 +1,23 @@
+[project]
+name = "rebase-platform"
+version = "0.1.0"
+description = "Rebase Energy Platform — multi-tenant API for energy asset management"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "timedb>=0.1.4",
+    "energydb>=0.1.0",
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "sqlalchemy>=2.0",
+    "alembic>=1.13",
+    "python-dotenv>=0.21",
+    "plotly>=5.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["rebase_platform*"]
